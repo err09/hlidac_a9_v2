@@ -1,0 +1,24 @@
+{
+  "discovery_mode": "quiet",
+  "video_resolution": 0,
+  "log_mode": "essential",
+  "suppress_jpeg_stderr": true,
+  "suppress_routine_chatter": true,
+  "ignored_ips": [],
+  "ignored_cam_ids": [],
+  "cameras": [
+    {
+      "name": "CAM_EXAMPLE",
+      "cam_id": "AUTO",
+      "ip": "192.168.1.100",
+      "dir": "CAM_EXAMPLE",
+      "is_node": true,
+      "mode": "alert",
+      "rotation": 0,
+      "video_resolution": 0,
+      "max_dir_size_mb": 200,
+      "light_jump_threshold": 18.0,
+      "motion_pixels_threshold": 400
+    }
+  ]
+}
