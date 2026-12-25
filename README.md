@@ -1,6 +1,6 @@
 # Hlidac v2 (`hlidac_a9`)
 
-A lightweight, **pure-Python surveillance pipeline and mobile-friendly web dashboard** for inexpensive **A9 / YsxLite Wi-Fi cameras** using the reverse-engineered **PPPP UDP protocol**—completely local with **zero cloud dependency** and **no Node.js**. If you haven't realized by now, pure AI slop by a non programmer.
+A lightweight, **pure-Python surveillance pipeline and mobile-friendly web dashboard** for inexpensive **A9 / YsxLite Wi-Fi cameras** using the reverse-engineered **PPPP UDP protocol**—completely local with **zero cloud dependency** and **no Node.js**. By now you must have realized this is pure AI slop by a non programmer, amirite?
 
 ---
 
